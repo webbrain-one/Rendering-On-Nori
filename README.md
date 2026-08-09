@@ -1,3 +1,5 @@
+
+
 <h2 align="center">Implementing Global Illumination Algorithms on Nori</h2>
 
 
@@ -72,7 +74,4 @@ Final Gathering as the photon mapping method, which combines photon estimation w
 <img src="https://www.ics.uci.edu/~zhanhanl/web_files/projects/vertex_connection_and_merging/vcm/caustic_vcm.png" alt="Caustic VCM" width=320 height=240>
 
 ## Thanks
-Thanks to [Prof. Shuang Zhao](www.shuangz.com) for helping me understand the multiple importance sampling and BDPT concept.
-
-
- 
+Thanks to [Prof. Shuang Zhao](http://www.shuangz.com) for helping me understand the multiple importance sampling and BDPT concept.
